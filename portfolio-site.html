@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website Case Study | Michelle Henderson</title>
+    <meta name="description" content="Case study detailing the design and front-end development of Michelle Henderson's mobile-first portfolio site using HTML5, CSS Grid, Flexbox, and JavaScript.">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" /> 
+<link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+   <header class="site-header" id="top">
+<div class="logo">
+    <a href="index.html">Michelle Henderson | Web Designer </a>
+</div>
+
+<button type="button" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+    <span class="hamburger-bar" aria-hidden="true"></span>
+    <span class="hamburger-bar" aria-hidden="true"></span>
+    <span class="hamburger-bar" aria-hidden="true"></span>
+</button>
+
+<nav class="site-nav">
+    <ul>
+        <li><a href="index.html">home</a></li>
+        <li><a href="index.html#about">about</a></li>
+        <li><a href="index.html#projects">projects</a></li>
+        <li><a href="index.html#contact">contact</a></li>
+        <li><a href="resume.html">resume</a></li>
+    </ul>
+</nav>
+   </header> 
+<main>
+<div class="container">
+   <section id="hero" class="hero-section-project">
+    <div class="hero-text">
+<h1 class="project-page-h1">Portfolio Website</h1>
+<span class="hero-subtitle-project-page"><p><b> 5. Portfolio Site</b> | <b>2026</b> | <b>Class:</b> Web and Digital Design Capstone</p> <p> <b>Collaboration:</b> Individual project | <b>Role:</b> Web Designer | <b>Media Used:</b> HTML, CSS, JavaScript</p>
+</span>
+    </div>
+
+    <div class="device-pair">
+    
+        <img src="images/portfolio-site.webp" alt="Desktop view of Portfolio website" width="1862" height="867" class="project-image-desktop border">
+
+<img src="images/portfolio-site-mobile.webp" alt="Mobile view of Portfolio website" width="345" height="782" class="project-image-mobile border">
+
+</div>
+
+</section>
+
+<section class="project-section">
+<h2 class="project-h2">Overview</h2>
+<p>Designed to present my web and app design projects alongside my resume and contact details, this portfolio replaces an earlier unfinished version while retaining my domain, hosting, and privacy-first analytics setup. I approached the build mobile-first—scaling up through media queries for larger screens—and focused on performance, image optimization, and strong Google Lighthouse results. Practicing more JavaScript and deploying live projects through GitHub were major priorities throughout development. With the site now live, I also plan to layer Answer Engine Optimization (AEO) alongside SEO to keep its content discoverable over time.</p>
+</section>
+
+<section class="project-section project-item">
+    <h2 class="project-h2">Project Highlights</h2>
+    <ul>
+        <li><b>Mobile-First Layout & CSS Architecture: </b>Built with a mobile-first workflow using media queries for larger viewports, CSS Grid and Flexbox, and CSS custom properties (variables), paired with original copy polished using AI.</li>
+        <li><b>JavaScript Interactivity: </b>Added JavaScript for scroll-triggered transitions, hamburger menu behavior, and an automatically updating copyright year.
+</li>
+        <li><b>Visual Assets & Site Infrastructure: </b>Created a custom favicon in Photoshop, produced a mini illustration using AI and Photoshop, configured privacy-first analytics, and managed domain registration and GitHub hosting.</li>
+        <li><b>Performance & Future Optimization: </b>Targeted 90+ Google Lighthouse scores through asset optimization and planned ongoing updates for both SEO and AEO.</li>
+    </ul>
+</section>
+
+<section class="project-section artifact">
+    <h2 class="project-h2">Site Map</h2>
+    <img src="images/portfolio-sitemap.webp" alt="Site map diagram showing page hierarchy and navigation structure for Portfolio Website" width="1116" height="427" loading="lazy">
+</section>
+
+<section class="project-section artifact">
+    <h2 class="project-h2">Wireframe</h2>
+    <img src="images/portfolio-wireframe-mobile.webp" alt="Low-fidelity wireframe showing mobile layout structure for Portfolio Website" width="1265" height="697" loading="lazy">
+    <img src="images/portfolio-wireframe-desktop.webp" alt="Low-fidelity wireframe showing desktop layout structure for Portfolio Website" width="1077" height="682" loading="lazy">
+</section>
+
+
+</div>
+<div class="project-pager">
+<div class="cta">
+  <a href="http://michellehenderson.dev/" target="_blank" rel="noopener noreferrer" class="btn">View Live Site</a>
+</div>
+<nav class="project-pagination" aria-label="Project pagination">
+  <a href="corinne-bailey-rae.html" class="pagination-link prev">
+    <span aria-hidden="true">&larr;</span> View Previous Project
+  </a>
+  <a href="lotus-yoga-studio.html" class="pagination-link next">
+    View Next Project <span aria-hidden="true">&rarr;</span>
+  </a>
+</nav>
+</div>
+   </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+        <p>&copy; <span id="current-year"></span> Michelle Henderson</p>
+
+        <div class="footer-social">
+      <a href="https://github.com/michellehendersondev" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+        <i class="fa-brands fa-github" aria-hidden="true"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/michellec-henderson/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+      </a>
+
+      <a href="https://meritpages.com/michellehenderson" target="_blank" rel="noopener noreferrer" aria-label="Merit Pages Profile">
+  <i class="fa-solid fa-award fa-xl" aria-hidden="true"></i>
+</a>
+    </div>
+
+        <a href="#top" class="back-to-top">back to top &uarr;</a>
+    </div>
+</footer>
+
+
+
+</body>
+</html>
