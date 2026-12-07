@@ -443,7 +443,7 @@ a:active{color:var( --text-on-light);
   height: auto;
   max-height: 260px;
   object-fit: contain;
-  justify-content: center;
+  margin: auto;
 }
 
 .project-card h3 {
