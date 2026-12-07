@@ -346,7 +346,7 @@ a:active{color:var( --text-on-light);
 
 .pagination-link span {
   display: inline-block;
-  text-decoration: none; /* Keeps the underline under the text only, not the arrow */
+  text-decoration: none; 
   transition: transform 0.2s ease;
 }
 
@@ -472,7 +472,7 @@ a:active{color:var( --text-on-light);
 }
 .site-footer {
   background-color: var(--bg-dark-glow);
-  color: #ffffff;            /* Base text color */
+  color: #ffffff;            
   padding: 2rem 1.5rem;
   position: relative;
 }
@@ -481,8 +481,10 @@ a:active{color:var( --text-on-light);
   position: absolute;
   right: 1.5rem;
   bottom: 1rem;
-  width: 80px;
-  height: auto;
+  /*width: 80px;
+  height: auto;*/
+  height: 80px; /*prevent touching top of footer on desktop view*/
+  width: auto;
 }
 
 .device-pair {
@@ -612,7 +614,7 @@ border: 1px solid #e0e0e0;
 
 .hero-section-project{
     padding-top:2rem;
-    background-color: var(--bg-light); /* Or var(--bg-dark-card) if dark */
+    background-color: var(--bg-light); 
     color: var(--text-on-light);
 }
 
@@ -629,10 +631,10 @@ border: 1px solid #e0e0e0;
 }
 
 .project-section{
-  background-color: var(--bg-light); /* Or var(--bg-dark-card) if dark */
+  background-color: var(--bg-light); 
   color: var(--text-on-light);
   padding: 1rem 1.25rem;
-  margin-bottom: 2rem; /* Creates the gap below each section */
+  margin-bottom: 2rem; 
 }
 
 .cta{
@@ -807,7 +809,7 @@ a:focus-visible {
     }
 
     .site-nav ul {
-        flex-direction: row; /* Horizontal alignment */
+        flex-direction: row; 
         padding: 0;
         gap: 1.5rem;
     }
