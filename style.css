@@ -888,6 +888,11 @@ a:focus-visible {
     align-items: center;
     text-align: center;
   }
+
+    .pause {
+    display: block;
+    margin-top: 0.75rem;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
