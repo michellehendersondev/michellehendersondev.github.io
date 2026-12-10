@@ -178,7 +178,10 @@ h2 {font-size: 2rem;
     gap: 0.5rem;
     white-space: nowrap;
     flex-shrink: 0;
-    text-decoration: none;
+}
+
+.site-header .logo {
+text-decoration: none;
 }
 
 .accent{
