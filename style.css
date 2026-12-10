@@ -10,16 +10,6 @@
   --border-subtle: rgba(165, 196, 232, 0.15);
 }
 
-.hero-section h1 {
-  color: #C4B5FD;
-  -webkit-font-smoothing: antialiased;
-}
-
-.projects-section h2 {
-  color: #C4B5FD;
-  -webkit-font-smoothing: antialiased;
-}
-
 *,
 *::before,
 *::after {
