@@ -7,12 +7,12 @@
   --text-muted-dark: #f0f6fc;
   --text-on-light: #0d1117;
   --accent: #7513ff;
-  --accent-on-dark: #C4B5FD;
   --border-subtle: rgba(165, 196, 232, 0.15);
 }
 
-.hero-text h1 {
-  --accent: var(--accent-on-dark);
+.hero-section h1 {
+  color: #C4B5FD;
+  -webkit-font-smoothing: antialiased;
 }
 
 
