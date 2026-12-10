@@ -11,7 +11,7 @@
   --border-subtle: rgba(165, 196, 232, 0.15);
 }
 
-.hero {
+.hero-text h1 {
   --accent: var(--accent-on-dark);
 }
 
